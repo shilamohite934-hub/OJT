@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+    <head><title>Grocery bill calculator</title> </head>
+    <body>
+        <h2>Grocery Bill</h2>
+        Enter price:<input type="number" id="price">
+        Enter quantity:<input type="number" id="quantity">
+        Enter discount:<input type="number" id="discount">
+        <button onclick="calculate()">Calculate Bill</button>
+        <h3 id="result"></h3>
+        <script>
+            function calculate(){
+                let price=Number(document.getElementById("price").value);
+                let quantity=Number(document.getElementById("quantity").value);
+                let discount=Number(document.getElementById("discount").value);
+                let bill=price*quantity;
+                let totalBill =bill-(bill*discount/100);
+                document.getElementById("result").textContent="Grocery Bill="+totalBill;
+            }
+            </script>
+    </body>

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+    <head><title>Reusable Function</title> </head>
+    <body>
+        <h2>Reusable Function</h2>
+        Enter principle:<input type="number" id="principle">
+        Enter rate:<input type="number" id="rate">
+         Enter years:<input type="number" id="years">
+        <button onclick="calculate()">Calculate Interest</button>
+        <h3 id="result"></h3>
+        <script>
+            function calculate(){
+                let principle=Number(document.getElementById("principle").value);
+                let rate=Number(document.getElementById("rate").value);
+                let years=Number(document.getElementById("years").value);
+                let interest=principle*rate*years/100;
+                document.getElementById("result").textContent="Interest="+interest;
+            }
+            </script>
+    </body>

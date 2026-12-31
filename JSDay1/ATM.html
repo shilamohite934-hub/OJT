@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+    <head><title>ATM </title> </head>
+    <body>
+        <h2>ATM cash withdrawal </h2>
+        Enter amount:<input type="number" id="amount">
+        <button onclick="calculate()">Withdraw</button>
+        <h3 id="result"></h3>
+        <script>
+            
+            function calculate(){
+                let amount=Number(document.getElementById("amount").value);
+                 let balance=50000;
+                if(amount <=0)
+                {
+                    document.getElementById("result").textContent="Enter amount is not greater than zero.";
+                }
+                else if(amount > balance)
+                {
+                    document.getElementById("result").textContent="Insufficient balance.";
+                }
+                else
+                {   balance=balance-amount;
+                    document.getElementById("result").textContent="Remaining balance="+balance;
+                }
+            }
+            </script>
+    </body>

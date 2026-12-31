@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Student Profile</title>
+    </head>
+    <body>
+        <h1>Student Profile</h1>
+        <button onclick="show()">Show </button>
+         <button onclick="show1()">Show </button>
+        <p id="result"></p>
+        <script>
+            const show = () => {
+                let student ={
+                    name:"Shila",
+                    roll:1,
+                    marks:50,
+                    course:"BCS",
+
+                }
+                student.marks=60;
+                student.email="shila@gmail.com";
+                
+                document.getElementById("result").innerText = student.name;
+                document.getElementById("result").innerText += " " + student.roll;
+                document.getElementById("result").innerText += " " + student.marks;
+                document.getElementById("result").innerText += " " + student.course;
+                document.getElementById("result").innerText += " " + student.email;
+            };
+                 const show1 = () => {
+                     let student ={
+                    name:"Shila",
+                    roll:1,
+                    marks:50,
+                    course:"BCS",
+
+                }
+                student.marks=60;
+                if(student.marks>40){
+                     document.getElementById("result").innerText = "pass";
+                }
+                else{
+                     document.getElementById("result").innerText ="fail";
+                }
+           
+            };
+        </script>
+    </body>
+</html>

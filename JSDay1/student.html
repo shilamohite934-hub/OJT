@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html><head><title>Student Marks List</title> </head> <body>
+<h2>Student Marks List</h2>
+Number of Students:<input type="number" id="n">
+<button onclick="calculate()">Submit</button>
+<p id="result"></p>
+<script>
+    function calculate() {
+        let n = Number(document.getElementById("n").value);
+        let marks = [];
+        let total = 0;
+        let highest = 0;
+        for (let i = 0; i < n; i++) {
+            marks[i] = Number(prompt("Enter marks:"));
+            total = total + marks[i];
+            if (marks[i] > highest) {
+                highest = marks[i];
+            }
+        }
+        let average = total / n;
+        document.getElementById("result").innerHTML = "Number of students: " + n + "<br>" 
+        document.getElementById("result").innerHTML ="Total marks: " + total + "<br>" 
+        document.getElementById("result").innerHTML = "Average: " + average.toFixed(2) + "<br>" 
+        document.getElementById("result").innerHTML = "Highest mark: " + highest;
+    }
+</script>
+</body>
+</html>

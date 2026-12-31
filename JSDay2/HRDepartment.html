@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Salary</title>
+    </head>
+    <body>
+        <h1>Salary</h1>
+        <button onclick="show()">Show </button>
+        <p id="result"></p>
+        <script>
+            const show = () => {
+                let list = ["25000","50000","60000"];
+                document.getElementById("result").innerText =list;
+                let filtered= list.filter(salary => parseInt(salary) > 40000);
+                document.getElementById("result").innerText = filtered;
+
+            let Increased= list.map(salary => parseInt(salary) * 1.1 );
+                document.getElementById("result").innerText = Increased;
+
+            let total= list.reduce((sum, salary) => sum + parseInt(salary), 0);
+                document.getElementById("result").innerText = total;
+
+            let average=Increased.reduce((sum, salary) => sum + salary, 0) / Increased.length;
+                document.getElementById("result").innerText = average;
+            
+            
+            
+                
+            };
+        </script>
+    </body>
+</html>

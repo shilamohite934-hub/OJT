@@ -1,0 +1,23 @@
+<!DOCTYPE html> 
+<html>
+     <head>   
+     <title>Callback Function Example</title> 
+</head> <body>   
+     <h2>Restaurant Order System</h2>   
+      <button onclick="placeOrder()"> Place Pizza Order </button>    
+      <h3 id="result"></h3>    
+      <script>        
+      // Callback function        
+      function informCustomer() {            
+        document.getElementById("result").innerHTML += "<br>Your pizza is ready!";        
+    }        
+    // Main function        
+    function preparePizza(callback) {            
+    document.getElementById("result").innerHTML ="1. Preparing your pizza...";  
+   // Call the callback function            
+   callback();        }        
+   // Function to place order       
+    function placeOrder() {            
+        preparePizza(informCustomer);
+     }   
+ </script> </body> </html>

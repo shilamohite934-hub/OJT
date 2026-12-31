@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>E-commerce Product</title>
+    </head>
+    <body>
+        <h1>E-commerce Product</h1>
+        <button onclick="show()">Show </button>
+        
+        <p id="result"></p>
+        <script>
+            const show = () => {
+                let product ={
+                    id:101,
+                    name:"Laptop",
+                    price:50000,
+                    quantity:10,
+                    catogory:"Electronics",
+
+                }
+        let total = product.price * product.quantity;
+
+        
+        let discount = product.price * 10 / 100;
+
+        
+        let finalPrice = product.price - discount;
+
+        let {id, name, price, quantity, category} = product;
+
+        // Display Output
+        document.getElementById("result").innerText =
+            "Product ID: " + id + "\n" +
+            "Product Name: " + name + "\n" +
+            "Price: ₹" + price + "\n" +
+            "Quantity: " + quantity + "\n" +
+            "Category: " + category + "\n" +
+            "Total Stock Value: ₹" + total + "\n" +
+            "Discount (10%): ₹" + discount + "\n" +
+            "Final Price: ₹" + finalPrice;
+            };
+           </script>
+    </body>
+</html>

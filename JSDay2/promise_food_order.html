@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>JavaScript Promise Example</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 40px;
+        }
+
+        button {
+            padding: 10px 20px;
+            cursor: pointer;
+        }
+
+        #result {
+            margin-top: 20px;
+            font-size: 18px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <h2>Online Food Order System</h2>
+
+    <p>Click below to order pizza.</p>
+
+    <button onclick="placeOrder()">Order Pizza</button>
+
+    <div id="result"></div>
+
+    <script>
+
+        // Function that returns a Promise
+
+        function orderPizza() {
+
+            return new Promise(function(resolve, reject) {
+
+                document.getElementById("result").innerHTML =
+                    "Order placed... Waiting for restaurant confirmation.";
+
+                // Wait for 3 seconds
+
+                setTimeout(function() {
+
+                    let pizzaAvailable = true;
+
+                    if (pizzaAvailable) {
+
+                        resolve("Your pizza order is accepted!");
+
+                    }
+                    else {
+
+                        reject("Sorry! Pizza is not available.");
+
+                    }
+
+                }, 3000);
+
+            });
+
+        }
+
+        // Place Order
+
+        function placeOrder() {
+
+            orderPizza()
+
+            .then(function(message) {
+
+                document.getElementById("result").innerHTML = message;
+
+            })
+
+            .catch(function(error) {
+
+                document.getElementById("result").innerHTML = error;
+
+            });
+
+        }
+
+    </script>
+
+</body>
+
+</html>

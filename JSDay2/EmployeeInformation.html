@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Employee Information</title>
+    </head>
+    <body>
+        <h1>Employee Information</h1>
+        <button onclick="show()">Show </button>
+         <button onclick="show1()">Show </button>
+           <button onclick="show2()">Show </button>
+            <button onclick="show3()">Show </button>
+        <p id="result"></p>
+        <script>
+            const show = () => {
+                let employee ={
+                    id:101,
+                    name:"Shila",
+                    deparment:"IT",
+                    salary:50000,
+
+                }
+                document.getElementById("result").innerText = employee.id +" "+ employee.name +" "+ employee.deparment +" "+ employee.salary;
+            };
+            const show1 =() => {
+                 let employee ={
+                    id:101,
+                    name:"Shila",
+                    deparment:"IT",
+                    salary:50000,
+
+                }
+                employee.salary = employee.salary * 1.1;
+                document.getElementById("result").innerText = employee.id +" "+ employee.name +" "+ employee.deparment +" "+ employee.salary;
+            };
+             const show2 =() => {
+                 let employee ={
+                    id:101,
+                    name:"Shila",
+                    deparment:"IT",
+                    salary:50000,
+
+                }
+                employee.destination = "Pune";
+                document.getElementById("result").innerText = employee.id +" "+ employee.name +" "+ employee.deparment +" "+ employee.salary +" "+ employee.destination;
+            };
+             const show3 =() => {
+                 let employee ={
+                    id:101,
+                    name:"Shila",
+                    deparment:"IT",
+                    salary:50000,
+
+                }
+                delete employee.salary;
+                document.getElementById("result").innerText = employee.id +" "+ employee.name +" "+ employee.deparment +" "+ employee.salary;
+            };
+        </script>
+    </body>
+</html>

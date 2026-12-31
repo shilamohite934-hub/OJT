@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>area of rectangle</title>
+    </head>
+    <body>
+        <h1>Area of Rectangle</h1>
+        <button onclick="show(10, 5)">Show Area</button>
+        <p id="result"></p>
+        <script>
+            const show = (length, width) => {
+                let area = length * width;
+                document.getElementById("result").innerText = "Area of rectangle: " + area;
+            };
+        </script>
+    </body>
+</html>

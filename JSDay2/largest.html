@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Percentage Calculator</title>
+    </head>
+    <body>
+        <h1>two largest numbers</h1>
+        <input type="number" id="num1">
+        <input type="number" id="num2">
+      
+        <button onclick="show()">Show Largest</button>
+        <p id="result"></p>
+        <script>
+            const show = () => {
+                let num1 = Number(document.getElementById("num1").value);
+                let num2 = Number(document.getElementById("num2").value);
+               
+               if(num1 > num2){
+                 document.getElementById("result").innerHTML = "Largest number: " + num1;
+               } else {
+                 document.getElementById("result").innerHTML = "Largest number: " + num2;
+               }
+            };
+        </script>
+    </body>
+</html>

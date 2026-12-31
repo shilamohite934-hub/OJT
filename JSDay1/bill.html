@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+    <head><title>Electricity Bill</title> </head>
+    <body>
+        <h2>Electricity Bill</h2>
+        <label><input type="number" id="units"></label>
+        <button onClick=Calculate()>Calculate Bill</button>
+        <h3 id="result"></h3>
+        <script>
+            function Calculate(){
+                let unit=Number(document.getElementById("units").value);
+                let bill;
+                if(unit<=100)
+            {
+                bill=unit*3;
+                
+            }
+            else if(unit<=200){
+                bill=(100*3)+((unit-100)*5);
+            }
+            else {
+                bill=(100*3)+(100*5)+((unit-200)*7);
+                
+            }
+             document.getElementById("result").innerHTML= bill;
+            }
+        </script>
+    </body>
+</html>
+           
